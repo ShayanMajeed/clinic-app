@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <title>Document</title>
+</head>
+<body>
+    <section id="doctor-view" class="content-section" style="display:none;">
+    <div class="doctor-layout">
+        <aside class="appointment-queue">
+            <h3>Today's Queue</h3>
+            <div id="queue-list">
+                </div>
+        </aside>
+
+        <div class="consultation-panel">
+            <div class="patient-header">
+                <div class="p-info">
+                    <h2 id="current-p-name">Select a Patient</h2>
+                    <span id="current-p-meta">Age: -- | Gender: --</span>
+                </div>
+                <button class="ai-btn" onclick="getAIDiagnosis()"><i class="fas fa-robot"></i> Ask MedAI</button>
+            </div>
+
+            <div class="clinical-notes">
+                <label>Symptoms & Observations</label>
+                <textarea id="symptoms-input" placeholder="Enter patient symptoms here..."></textarea>
+                
+                <div class="diagnosis-box">
+                    <label>Final Diagnosis</label>
+                    <input type="text" id="diagnosis-input" placeholder="E.g. Acute Bronchitis">
+                </div>
+
+                <div class="prescription-area">
+                    <label>Prescription</label>
+                    <div id="medication-list">
+                        </div>
+                    <button class="add-med-btn" onclick="addMedRow()">+ Add Medication</button>
+                </div>
+                
+                <button class="save-btn">Complete & Print Rx</button>
+            </div>
+        </div>
+    </div>
+</section>
+</body>
+</html>

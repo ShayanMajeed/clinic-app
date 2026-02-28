@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedAI | Clinic Management SaaS</title>
+    <link rel="stylesheet" href="index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/your-icon-code.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="container">
+        <nav class="sidebar">
+            <div class="logo">
+                <h2>Med<span>AI</span></h2>
+            </div>
+            <ul>
+                <li class="active" onclick="showSection('dashboard')"><i class="fas fa-chart-line"></i> Dashboard</li>
+                <li onclick="showSection('doctors')"><i class="fas fa-user-md"></i> Manage Doctors</li>
+                <li onclick="showSection('receptionists')"><i class="fas fa-user-tie"></i> Receptionists</li>
+                <li onclick="showSection('ai-diagnosis')"><i class="fas fa-robot"></i> AI Diagnosis</li>
+                <li onclick="showSection('settings')"><i class="fas fa-cog"></i> Subscriptions</li>
+            </ul>
+            <div class="user-profile">
+                <p>Admin Mode</p><br>
+                <button class="logout-btn">Logout</button>
+            </div>
+        </nav>
+
+        <div class="form-box">
+    <h2>Admin Panel – Manage Doctors</h2>
+            
+            <!-- Add Doctor Form -->
+                <input type="text" id="name" placeholder="Doctor Name">
+                <input type="text" id="specialization" placeholder="Specialization">
+                <input type="number" id="fee" placeholder="Consultation Fee">
+                <input type="text" id="schedule" placeholder="Schedule"><br>
+                <button onclick="addDoctor()">Add Doctor</button>
+            </div>
+            <br>
+            <!-- Doctor Table -->
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Specialization</th>
+                        <th>Fee</th>
+                        <th>Schedule</th>
+                    </tr>
+                    <tbody>
+                        <tr>
+                        <th>Ali Hassan</th>
+                        <th>Cardiologist</th>
+                        <th>2000</th>
+                        <th>Mon-Wed (9AM TO 5PM)</th>
+                    </tr>
+                    </tbody>
+                    <tbody>
+                        <tr>
+                        <th>Muhammad Anus</th>
+                        <th>Psycologist</th>
+                        <th>3000</th>
+                        <th>Mon-Fri (8AM TO 3PM)</th>
+                    </tr>
+                    </tbody>
+                    <tbody>
+                        <tr>
+                        <th>Rahsid</th>
+                        <th>Physiotherapist</th>
+                        <th>5000</th>
+                        <th>Mon-Sun (7AM TO 10PM)</th>
+                    </tr>
+                    </tbody>
+                </thead>
+            <tbody id="doctorList"></tbody>
+</table>
+
+<script src="index.js"></script>
+</body>
+</html>

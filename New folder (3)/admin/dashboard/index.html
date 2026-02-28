@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedAI | Clinic Management SaaS | Dashboard</title>
+    <link rel="stylesheet" href="index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/your-icon-code.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="container">
+        <nav class="sidebar">
+            <div class="logo">
+                <h2>Med<span>AI</span></h2>
+            </div>
+            <ul>
+                <li class="active" onclick="showSection('dashboard')"><i class="fas fa-chart-line"></i><a href="../dashboard/index.html">Dashboard</a></li>
+                <li onclick="showSection('doctors')"><i class="fas fa-user-md"></i><a href="../managedoctor/index.html">Manage Doctors</a></li>
+                <li onclick="showSection('ai-diagnosis')"><i class="fas fa-robot"></i><a href="../viewanalytics/index.html">View Analytics</a></li>
+            </ul>
+            <div class="user-profile">
+                <p>Admin Mode</p><br>
+                <button class="logout-btn">Logout</button>
+            </div>
+        </nav>
+
+        <main class="content">
+            <header>
+                <h1 id="section-title">Admin Dashboard</h1>
+                <div class="date-display" id="current-date"></div>
+            </header>
+
+            <section id="dashboard" class="content-section">
+                <div class="stats-grid">
+                    <div class="card"><h3>Total Doctors</h3><p id="doc-count">12</p></div>
+                    <div class="card"><h3>Daily Appointments</h3><p>48</p></div>
+                    <div class="card"><h3>AI Diagnoses</h3><p>156</p></div>
+                    <div class="card"><h3>Revenue</h3><p>$4,200</p></div>
+                </div>
+            </section>
+</main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
